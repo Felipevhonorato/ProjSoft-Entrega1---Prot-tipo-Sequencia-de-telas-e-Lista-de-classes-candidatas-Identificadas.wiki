@@ -1,6 +1,6 @@
-Link do Mapeamento(Fluxo):
+Link do Mapeamento(Fluxo):<img width="9506" height="880" alt="Mapeamento_Marmita drawio" src="https://github.com/user-attachments/assets/3600a4e8-582d-4a4d-a766-78428b719e97" />
 
-Link da Sequência de telas: 
+Link da Sequência de telas: https://quiet-design-55346144.figma.site/
 
 Link do Vídeo: 
 
