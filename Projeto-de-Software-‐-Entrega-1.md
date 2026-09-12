@@ -4,7 +4,7 @@ Link do Mapeamento(Fluxo): [Mapeamento_Marmita.drawio](https://github.com/user-a
 
 Link da Sequência de telas: https://quiet-design-55346144.figma.site/
 
-Link do Vídeo: 
+Link do Vídeo: https://youtu.be/NiXktAfRwUk
 
 Classe candidata               | Possíveis atributos / responsabilidades                    
 Assinante                      | número de celular                                          
