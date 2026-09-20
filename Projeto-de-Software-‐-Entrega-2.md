@@ -7,43 +7,44 @@ RA: 10735577
 
 Primeira Entrega
 
-Link do Mapeamento(Fluxo): [Mapeamento_Marmita.drawio](https://github.com/user-attachments/files/32147185/Mapeamento_Marmita.drawio)
+ Link do Mapeamento(Fluxo): [Mapeamento_Marmita.drawio](https://github.com/user-attachments/files/32147185/Mapeamento_Marmita.drawio)
 
--> Abrir draw.io no navegador -> Ficheiro -> Abrir de Aparelho
+ -> Abrir draw.io no navegador -> Ficheiro -> Abrir de Aparelho
 
-Link da Sequência de telas: https://quiet-design-55346144.figma.site/
+ Link da Sequência de telas: https://quiet-design-55346144.figma.site/
 
-Link do Vídeo: https://youtu.be/NiXktAfRwUk
+ Link do Vídeo: https://youtu.be/NiXktAfRwUk
 
-Classe candidata | Possíveis atributos / responsabilidades
+ Classe candidata | Possíveis atributos / responsabilidades
 
-Assinante | número de celular
+ Assinante | número de celular
 
-Plano de Assinatura | quantidade de refeições, periodicidade de entrega, valor
+ Plano de Assinatura | quantidade de refeições, periodicidade de entrega, valor
 
-Preferência Alimentar | tipo de preferência: tradicional, vegetariana, sem lactose
+ Preferência Alimentar | tipo de preferência: tradicional, vegetariana, sem lactose
 
-Cardápio | pratos principais, acompanhamentos, sobremesas
+ Cardápio | pratos principais, acompanhamentos, sobremesas
 
-Prato Principal | informações do prato
+ Prato Principal | informações do prato
 
-Acompanhamento | informações do acompanhamento
+ Acompanhamento | informações do acompanhamento
 
-Sobremesa | informações da sobremesa
+ Sobremesa | informações da sobremesa
 
-Pedido | composição do pedido, status
+ Pedido | composição do pedido, status
 
-Endereço | dados do endereço de entrega
+ Endereço | dados do endereço de entrega
 
-Pagamento | valor, status do pagamento, dados necessários
+ Pagamento | valor, status do pagamento, dados necessários
 
-Cartão de Crédito | dados do cartão
+ Cartão de Crédito | dados do cartão
 
-Protocolo | número do protocolo
+ Protocolo | número do protocolo
 
-Operadora de Cartão de Crédito | autorização do pagamento
+ Operadora de Cartão de Crédito | autorização do pagamento
 
 
-Segunda Entrega 
-Diagrama de classes:                       
+SEGUNDA ENTREGA:
+
+ Diagrama de classes:                       
 <img width="1254" height="1254" alt="Diagrama_De_Classes" src="https://github.com/user-attachments/assets/db88c9d8-e5d7-4c91-8872-11dd58c1cc53" />
