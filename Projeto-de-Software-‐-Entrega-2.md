@@ -48,4 +48,5 @@ Primeira Entrega
 SEGUNDA ENTREGA:
 
  Diagrama de classes:                       
-<img width="1254" height="1254" alt="Diagrama_De_Classes" src="https://github.com/user-attachments/assets/db88c9d8-e5d7-4c91-8872-11dd58c1cc53" />
+<img width="1254" height="1254" alt="modelo de clasess" src="https://github.com/user-attachments/assets/81964c27-c175-4277-8ff1-28258c7c3043" />
+
