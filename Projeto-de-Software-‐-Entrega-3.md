@@ -5,5 +5,6 @@ Professora: Ana Claudia Rossi
 Integrantes:
 
 Daniel Henrique Carvalho — RA: 10736657
+
 Felipe Sousa Vasques Honorato  — RA: 10735577
 
