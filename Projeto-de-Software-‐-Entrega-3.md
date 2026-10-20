@@ -24,16 +24,14 @@ Esta modelagem do **fluxo principal** foi dividida em três diagramas de sequên
 ## Fluxo principal dividido em três partes
 
 ### Parte 1 — Identificação, plano e preferências (passos 1–9)
+<img width="3200" height="5045" alt="sequencia" src="https://github.com/user-attachments/assets/631a294c-d8c6-42fe-99de-23ba78f69472" />
 
-[**Abrir imagem completa em SVG**](01_identificacao_plano_preferencias/sequencia.svg) · [Baixar PNG](01_identificacao_plano_preferencias/sequencia.png) · [Editar fonte PlantUML](01_identificacao_plano_preferencias/sequencia.puml) · [Classes desta etapa](01_identificacao_plano_preferencias/classes_projeto.svg)
 
-[![Diagrama de sequência — Parte 1](01_identificacao_plano_preferencias/preview.png)](01_identificacao_plano_preferencias/sequencia.svg)
 
 ### Parte 2 — Cardápio, escolhas e endereço (passos 10–22)
 
-[**Abrir imagem completa em SVG**](02_cardapio_pedido_endereco/sequencia.svg) · [Baixar PNG](02_cardapio_pedido_endereco/sequencia.png) · [Editar fonte PlantUML](02_cardapio_pedido_endereco/sequencia.puml) · [Classes desta etapa](02_cardapio_pedido_endereco/classes_projeto.svg)
+![sequencia2](https://github.com/user-attachments/assets/b1570d61-4339-4a7a-a136-50bb5a10ac7f)
 
-[![Diagrama de sequência — Parte 2](02_cardapio_pedido_endereco/preview.png)](02_cardapio_pedido_endereco/sequencia.svg)
 
 ### Parte 3 — Pagamento e confirmação (passos 23–32)
 
