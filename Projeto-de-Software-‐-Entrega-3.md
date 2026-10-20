@@ -30,7 +30,8 @@ Esta modelagem do **fluxo principal** foi dividida em três diagramas de sequên
 
 ### Parte 2 — Cardápio, escolhas e endereço (passos 10–22)
 
-![sequencia2](https://github.com/user-attachments/assets/b1570d61-4339-4a7a-a136-50bb5a10ac7f)
+![sequencia2](https://github.com/user-attachments/assets/239133aa-4bac-44ea-9b68-bd332d0014c6)
+
 
 
 ### Parte 3 — Pagamento e confirmação (passos 23–32)
