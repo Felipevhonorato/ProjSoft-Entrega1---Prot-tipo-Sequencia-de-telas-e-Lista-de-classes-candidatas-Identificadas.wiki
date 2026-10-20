@@ -11,7 +11,6 @@
 
 Este trabalho parte do [domínio corrigido](Entrega-2-Modelo-de-dominio-corrigido). O fluxo principal está dividido em cinco interações contínuas, seguido de três fluxos alternativos. **Cada interação tem seu diagrama de classes correspondente e sua tabela de mensagens.** Os mesmos objetos continuam entre partes: a assinatura e o pedido criados em UC01.2 não são recriados nas partes seguintes.
 
-O [exemplo de Wiki](https://github.com/GiovaniCestari/N2---Entrega-3-Diagrama-de-Sequencia-e-Diagrama-de-Classes-de-Projeto/wiki/Entrega-N2-%E2%80%90-Modelagem-de-Projeto) foi usado como referência de organização. Regras de negócio vêm do enunciado e da inspeção do [protótipo do grupo](https://quiet-design-55346144.figma.site/), conforme o registro de [regras e correspondência](Regras-e-prototipo).
 
 Ator principal: Assinante. Ator secundário: Operadora de Cartão de Crédito. Pré-condição: planos disponíveis e cardápio atualizado. Pós-condição de sucesso: dados validados, plano e periodicidade definidos, preferências e seleção registradas, endereço armazenado, pagamento confirmado, pedido aprovado e assinatura ativa.
 
