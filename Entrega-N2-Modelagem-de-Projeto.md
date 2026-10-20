@@ -18,14 +18,14 @@ Ator principal: Assinante. Ator secundário: Operadora de Cartão de Crédito. P
 
 | Página | Passos do enunciado | Conteúdo |
 |---|---|---|
-| [Identificação por SMS](UC01-01) | 1–5 | Celular informado e código correto. A validação incorreta é detalhada no FA1. |
+| [Identificação por SMS](UC01-01) | 1–5 | Celular informado e código correto. A validação incorreta é detalhada no Fluxo alternativo 1. |
 | [Plano e preferências](UC01-02) | 6–9 | Selecionar oferta e registrar preferências. Cria Assinatura e Pedido uma única vez. |
-| [Cardápio e seleção](UC01-03) | 10–19 | Pratos principais, acompanhamentos e sobremesas, nesta ordem; resumo final. FA2 detalha o excesso de quantidade. |
+| [Cardápio e seleção](UC01-03) | 10–19 | Pratos principais, acompanhamentos e sobremesas, nesta ordem; resumo final. Fluxo alternativo 2 detalha o excesso de quantidade. |
 | [Resumo e endereço](UC01-04) | 19–24 | Confirmar resumo, informar endereço e passar a Aguardando Pagamento. |
-| [Pagamento e confirmação](UC01-05) | 25–32 | Autorizar pela operadora, registrar resultado, ativar assinatura e aprovar pedido. FA3 trata recusa. |
-| [FA1 — Código inválido](UC01-06) | FA1, vinculado a 3–4 | Permitir correção; no terceiro erro bloquear o desafio e solicitar novo código. Reenvio invalida o anterior e reinicia tentativas. |
-| [FA2 — Quantidade acima do limite](UC01-07) | FA2, vinculado a 10–18 | Rejeitar a alteração antes de modificar o pedido, informar limite e permitir desmarcar/ajustar a seleção. |
-| [FA3 — Pagamento recusado](UC01-08) | FA3, vinculado a 26–27 | Registrar cada recusa, permitir mesmo ou outro cartão; aprovação retorna ao principal e desistência encerra sem ativação. |
+| [Pagamento e confirmação](UC01-05) | 25–32 | Autorizar pela operadora, registrar resultado, ativar assinatura e aprovar pedido. Fluxo alternativo 3 trata recusa. |
+| [Fluxo alternativo 1 — Código inválido](UC01-06) | Fluxo alternativo 1, vinculado a 3–4 | Permitir correção; no terceiro erro bloquear o desafio e solicitar novo código. Reenvio invalida o anterior e reinicia tentativas. |
+| [Fluxo alternativo 2 — Quantidade acima do limite](UC01-07) | Fluxo alternativo 2, vinculado a 10–18 | Rejeitar a alteração antes de modificar o pedido, informar limite e permitir desmarcar/ajustar a seleção. |
+| [Fluxo alternativo 3 — Pagamento recusado](UC01-08) | Fluxo alternativo 3, vinculado a 26–27 | Registrar cada recusa, permitir mesmo ou outro cartão; aprovação retorna ao principal e desistência encerra sem ativação. |
 
 
 ## Diagramas de sequência
@@ -34,9 +34,9 @@ As partes abaixo continuam a mesma contratação. Cada título leva à página c
 
 ### 1. Identificação por SMS
 
-![Identificação por SMS](https://github.com/user-attachments/assets/f58eaaca-891e-4b05-8563-248482ed5911)
+![Identificação por SMS](https://github.com/user-attachments/assets/a6c94996-ac83-4d7b-a31e-aea674dca52a)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/f58eaaca-891e-4b05-8563-248482ed5911) · [Mensagens e classes correspondentes](UC01-01)
+[Ampliar diagrama](https://github.com/user-attachments/assets/a6c94996-ac83-4d7b-a31e-aea674dca52a) · [Mensagens e classes correspondentes](UC01-01)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
@@ -64,9 +64,9 @@ As partes abaixo continuam a mesma contratação. Cada título leva à página c
 
 ### 3. Cardápio e seleção
 
-![Cardápio e seleção](https://github.com/user-attachments/assets/c10583d8-e976-446b-8366-297ac80468a4)
+![Cardápio e seleção](https://github.com/user-attachments/assets/4a39f71b-da3e-47db-8f25-0eeb59a3aafb)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/c10583d8-e976-446b-8366-297ac80468a4) · [Mensagens e classes correspondentes](UC01-03)
+[Ampliar diagrama](https://github.com/user-attachments/assets/4a39f71b-da3e-47db-8f25-0eeb59a3aafb) · [Mensagens e classes correspondentes](UC01-03)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
@@ -94,9 +94,9 @@ As partes abaixo continuam a mesma contratação. Cada título leva à página c
 
 ### 5. Pagamento e confirmação
 
-![Pagamento e confirmação](https://github.com/user-attachments/assets/44e7265c-920a-451f-9c65-ea90e315f1e7)
+![Pagamento e confirmação](https://github.com/user-attachments/assets/297b0fd8-386a-494a-be22-51227013b332)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/44e7265c-920a-451f-9c65-ea90e315f1e7) · [Mensagens e classes correspondentes](UC01-05)
+[Ampliar diagrama](https://github.com/user-attachments/assets/297b0fd8-386a-494a-be22-51227013b332) · [Mensagens e classes correspondentes](UC01-05)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
@@ -107,48 +107,48 @@ As partes abaixo continuam a mesma contratação. Cada título leva à página c
 
 </details>
 
-### 6. FA1 — Código inválido
+### 6. Fluxo alternativo 1 — Código inválido
 
-![FA1 — Código inválido](https://github.com/user-attachments/assets/56dfd62e-5cec-4976-bf15-8b18022faf07)
+![Fluxo alternativo 1 — Código inválido](https://github.com/user-attachments/assets/4dfa71ca-72ec-41e0-b08c-ad7790454b07)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/56dfd62e-5cec-4976-bf15-8b18022faf07) · [Mensagens e classes correspondentes](UC01-06)
+[Ampliar diagrama](https://github.com/user-attachments/assets/4dfa71ca-72ec-41e0-b08c-ad7790454b07) · [Mensagens e classes correspondentes](UC01-06)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
 
-![Classes — FA1 — Código inválido](https://github.com/user-attachments/assets/658ddca5-4962-4538-acee-6341a5082caa)
+![Classes — Fluxo alternativo 1 — Código inválido](https://github.com/user-attachments/assets/ffc76188-4734-4bbf-bc80-ce9fd9fb1fd5)
 
-[Ampliar classes](https://github.com/user-attachments/assets/658ddca5-4962-4538-acee-6341a5082caa)
+[Ampliar classes](https://github.com/user-attachments/assets/ffc76188-4734-4bbf-bc80-ce9fd9fb1fd5)
 
 </details>
 
-### 7. FA2 — Quantidade acima do limite
+### 7. Fluxo alternativo 2 — Quantidade acima do limite
 
-![FA2 — Quantidade acima do limite](https://github.com/user-attachments/assets/aac0f87d-537f-45b3-803f-042ce23f5790)
+![Fluxo alternativo 2 — Quantidade acima do limite](https://github.com/user-attachments/assets/bcb3da83-c84a-4280-b40e-2df677336d1b)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/aac0f87d-537f-45b3-803f-042ce23f5790) · [Mensagens e classes correspondentes](UC01-07)
+[Ampliar diagrama](https://github.com/user-attachments/assets/bcb3da83-c84a-4280-b40e-2df677336d1b) · [Mensagens e classes correspondentes](UC01-07)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
 
-![Classes — FA2 — Quantidade acima do limite](https://github.com/user-attachments/assets/1c5f350f-0e3e-4a65-aaaf-b0a67a0f6746)
+![Classes — Fluxo alternativo 2 — Quantidade acima do limite](https://github.com/user-attachments/assets/dd975261-017e-43b9-9c2f-fc251e6fe566)
 
-[Ampliar classes](https://github.com/user-attachments/assets/1c5f350f-0e3e-4a65-aaaf-b0a67a0f6746)
+[Ampliar classes](https://github.com/user-attachments/assets/dd975261-017e-43b9-9c2f-fc251e6fe566)
 
 </details>
 
-### 8. FA3 — Pagamento recusado
+### 8. Fluxo alternativo 3 — Pagamento recusado
 
-![FA3 — Pagamento recusado](https://github.com/user-attachments/assets/abd33cd7-2e58-416c-974d-b039f65b8c5a)
+![Fluxo alternativo 3 — Pagamento recusado](https://github.com/user-attachments/assets/1afc82ba-dd39-4939-8f42-f96991ad3dec)
 
-[Ampliar diagrama](https://github.com/user-attachments/assets/abd33cd7-2e58-416c-974d-b039f65b8c5a) · [Mensagens e classes correspondentes](UC01-08)
+[Ampliar diagrama](https://github.com/user-attachments/assets/1afc82ba-dd39-4939-8f42-f96991ad3dec) · [Mensagens e classes correspondentes](UC01-08)
 
 <details>
 <summary>Ver diagrama de classes desta interação</summary>
 
-![Classes — FA3 — Pagamento recusado](https://github.com/user-attachments/assets/a5e77d42-0425-4c99-806b-59ff1ed062a9)
+![Classes — Fluxo alternativo 3 — Pagamento recusado](https://github.com/user-attachments/assets/73f8c18d-70f8-43dd-b86b-0255b1964627)
 
-[Ampliar classes](https://github.com/user-attachments/assets/a5e77d42-0425-4c99-806b-59ff1ed062a9)
+[Ampliar classes](https://github.com/user-attachments/assets/73f8c18d-70f8-43dd-b86b-0255b1964627)
 
 </details>
 
@@ -178,7 +178,7 @@ Visão complementar solicitada pelo grupo, com os nomes dos métodos e parâmetr
 | Coleções | RepositorioAssinantes, CatalogoPlanos, CatalogoRefeicoes, RepositorioAssinaturas | Localização, filtragem e armazenamento de conjuntos de objetos. |
 | Serviço | ServicoConfirmacao | Gerar protocolo único e calcular previsão de entrega segundo a política de calendário. |
 
-Não se adicionou uma classe `ColecaoItensPedido` sem responsabilidade própria. O Pedido detém sua composição de itens e a percorre, como mostrado no FA2; CatalogoRefeicoes percorre explicitamente os objetos Refeicao durante o filtro. Uma coleção não substitui a entidade sobre a qual a regra deve operar.
+Não se adicionou uma classe `ColecaoItensPedido` sem responsabilidade própria. O Pedido detém sua composição de itens e a percorre, como mostrado no Fluxo alternativo 2; CatalogoRefeicoes percorre explicitamente os objetos Refeicao durante o filtro. Uma coleção não substitui a entidade sobre a qual a regra deve operar.
 
 ## Convenções UML
 
@@ -205,7 +205,7 @@ Não se adicionou uma classe `ColecaoItensPedido` sem responsabilidade própria.
 
 ## Referências
 
-- Enunciado Projeto 2oSem2026, páginas 2–3: fluxo principal e FA1/FA2/FA3.
+- Enunciado Projeto 2oSem2026, páginas 2–3: fluxo principal e Fluxo alternativo 1/Fluxo alternativo 2/Fluxo alternativo 3.
 - Material de Apoio — Modelo de Interação — Diagrama de Sequencia, páginas 1–3 (responsabilidades), 4–6 (mensagens e criação), 7–10 (fragmentos e coleções).
 - A04 — Diagrama de Classes e Associação, páginas 2, 6–10 e 15–27.
 - A05 — Material de Apoio — Semana 08, páginas 1–2.
