@@ -162,7 +162,7 @@ As vistas por interação mostram somente as operações relevantes àquela inte
 
 ## Classes do domínio com métodos sem tipos
 
-Visão complementar solicitada pelo grupo, com os nomes dos métodos e parâmetros, sem tipos de parâmetros ou retorno. O [modelo conceitual sem métodos](Entrega-2-Modelo-de-dominio-corrigido) continua disponível separadamente.
+Visão complementar, com os nomes dos métodos e parâmetros, sem tipos de parâmetros ou retorno. O [modelo conceitual sem métodos](Entrega-2-Modelo-de-dominio-corrigido) continua disponível separadamente.
 
 ![Classes do domínio com métodos](https://github.com/user-attachments/assets/8e915319-e4a7-4459-89c5-0b27c0b7b0ea)
 
