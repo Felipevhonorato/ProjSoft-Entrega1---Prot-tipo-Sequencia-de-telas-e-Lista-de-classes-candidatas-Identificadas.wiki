@@ -48,3 +48,19 @@ Foram preservados os planos semanais de 6, 12 e 20 refeições, os preços de R$
 A [correspondência estrutural UML e Java](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/Rastreabilidade.md#correspondência-estrutural-e-diferenças-de-representação) detalha as adaptações: identificadores locais de catálogo, enums, records, respostas devolvidas à fronteira e cartão fictício do simulador. O desenho descreve a integração de cartão; a demonstração não solicita número completo, titular, validade ou CVV.
 
 Além dos cinco cenários pela interface, a verificação executa nove combinações de plano e preferência pelo controlador. Inclui um assinante já cadastrado, confirmação obrigatória da preferência em cada contratação, limites das três categorias, impedimento de avanço prematuro e releitura do TXT. Pedido e pagamentos possuem identificadores; cada tentativa também guarda data/hora. O vídeo demonstra os mesmos cinco cenários e a sequência de telas permanece válida após esses reforços internos.
+
+## Localização das classes no código
+
+Cada classe, record e enum possui seu próprio arquivo, com o mesmo nome. A tabela do [README — classes do modelo de domínio](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/README.md#onde-encontrar-as-classes-do-modelo-de-domínio) oferece um link direto para cada conceito do diagrama.
+
+| Parte | Pasta no projeto |
+|---|---|
+| Entidades, valores e estados | [dominio](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/dominio) |
+| Tela e gateways | [fronteira](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/fronteira) |
+| Controlador | [controle](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/controle) |
+| Catálogos | [colecao](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/colecao) |
+| Repositórios e arquivos TXT | [persistencia](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/persistencia) |
+| Protocolo e previsão | [servico](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/servico) |
+| Dados de entrada e resposta | [dto](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/dto) |
+
+A leitura começa por `Main.java`, segue para `fronteira/TelaAssinatura.java` e depois `controle/ControladorAssinatura.java`. Os trechos do vídeo continuam correspondendo às mesmas classes, agora em arquivos individuais.
