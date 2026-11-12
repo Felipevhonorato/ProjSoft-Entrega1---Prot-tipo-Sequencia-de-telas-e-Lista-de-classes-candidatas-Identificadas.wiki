@@ -38,3 +38,13 @@ https://github.com/user-attachments/assets/d2245575-7483-45f8-8f67-14be6e86b61a
 Use JDK 17 ou superior. Na pasta entrega4, execute .\executar.ps1 no PowerShell. Para reproduzir os testes, use .\executar.ps1 -Testar. O [README](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/README.md) traz também os comandos para Linux e macOS.
 
 Os repositórios gravam cadastros e assinaturas em TXT. Os testes relêem os arquivos e verificam itens, endereço, protocolo, estados e tentativas. O SMS e o pagamento são simulações; use os dados fictícios indicados no README.
+
+## Coerência com as entregas anteriores
+
+A Entrega 2 mantém o modelo de domínio; a N2 detalha os objetos de fronteira, controle, entidades e coleções; esta implementação realiza suas responsabilidades em Java. As cinco partes do fluxo principal representam a mesma contratação. Os três fluxos alternativos continuam sendo código inválido, limite de refeições e pagamento recusado.
+
+Foram preservados os planos semanais de 6, 12 e 20 refeições, os preços de R$ 119,40, R$ 214,80 e R$ 318,00 e a seleção separada de pratos, acompanhamentos e sobremesas. A confirmação mostra plano, refeições, periodicidade, endereço, previsão e protocolo.
+
+A [correspondência estrutural UML e Java](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/Rastreabilidade.md#correspondência-estrutural-e-diferenças-de-representação) detalha as adaptações: identificadores locais de catálogo, enums, records, respostas devolvidas à fronteira e cartão fictício do simulador. O desenho descreve a integração de cartão; a demonstração não solicita número completo, titular, validade ou CVV.
+
+Além dos cinco cenários pela interface, a verificação executa nove combinações de plano e preferência pelo controlador. Inclui um assinante já cadastrado, confirmação obrigatória da preferência em cada contratação, limites das três categorias, impedimento de avanço prematuro e releitura do TXT. Pedido e pagamentos possuem identificadores; cada tentativa também guarda data/hora. O vídeo demonstra os mesmos cinco cenários e a sequência de telas permanece válida após esses reforços internos.
