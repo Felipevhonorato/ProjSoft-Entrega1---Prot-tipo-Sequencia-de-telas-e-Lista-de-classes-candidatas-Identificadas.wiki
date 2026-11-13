@@ -56,3 +56,23 @@ Cada classe, record e enum possui seu próprio arquivo, com o mesmo nome. A tabe
 | Dados de entrada e resposta | [dto](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/dto) |
 
 A leitura começa por `Main.java`, segue para `fronteira/TelaAssinatura.java` e depois `controle/ControladorAssinatura.java`.
+
+
+## Cardápio e endereço na versão atual
+
+As refeições agora têm nomes, como Frango grelhado com arroz e feijão, Arroz branco e Pudim de leite. Repetir `TP1` acrescenta unidade; `-TP1` retira uma; `TP1 3` define três unidades e `TP1 0` remove o prato. Repetições também valem para acompanhamentos e sobremesas. Os limites contam unidades por categoria, sem alterar o preço do plano.
+
+O endereço é validado campo a campo. A tela repete apenas o campo inválido, o controlador coordena e Endereco contém as regras, também aplicadas no construtor. O teste `quantidades-e-endereco` exercita essas entradas pela fronteira e relê as quantidades e os nomes persistidos. São seis cenários pela tela e nove combinações pelo controlador.
+
+### Executar no Bash do Codespaces
+
+Na raiz do repositório atualizado:
+
+```bash
+cd entrega4
+mkdir -p build
+find src -name '*.java' > build/fontes.txt
+javac --release 17 -encoding UTF-8 -d build @build/fontes.txt && java -cp build minharefeicao.Main dados
+```
+
+Se já estiver em entrega4, pule o primeiro comando. É necessário JDK 17 ou superior.
