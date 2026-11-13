@@ -5,14 +5,6 @@ Daniel Henrique Carvalho e Felipe Sousa Vasques Honorato
 
 [Projeto Java e instruções de execução](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4) · [Correspondência UML e Java](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/Rastreabilidade.md) · [Diagramas da N2](Entrega-N2-Modelagem-de-Projeto)
 
-## Vídeo demonstrativo
-
-Duração: 2 min 11 s. Explicação em português nos quadros e legendas, com os diagramas, trechos de código e saídas reais da interface de terminal durante os testes.
-
-https://github.com/user-attachments/assets/d2245575-7483-45f8-8f67-14be6e86b61a
-
-[Arquivo MP4 no repositório](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/demonstracao.mp4)
-
 ## Da sequência ao Java
 
 | Trecho UML | Responsabilidade implementada |
@@ -47,7 +39,7 @@ Foram preservados os planos semanais de 6, 12 e 20 refeições, os preços de R$
 
 A [correspondência estrutural UML e Java](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/Rastreabilidade.md#correspondência-estrutural-e-diferenças-de-representação) detalha as adaptações: identificadores locais de catálogo, enums, records, respostas devolvidas à fronteira e cartão fictício do simulador. O desenho descreve a integração de cartão; a demonstração não solicita número completo, titular, validade ou CVV.
 
-Além dos cinco cenários pela interface, a verificação executa nove combinações de plano e preferência pelo controlador. Inclui um assinante já cadastrado, confirmação obrigatória da preferência em cada contratação, limites das três categorias, impedimento de avanço prematuro e releitura do TXT. Pedido e pagamentos possuem identificadores; cada tentativa também guarda data/hora. O vídeo demonstra os mesmos cinco cenários e a sequência de telas permanece válida após esses reforços internos.
+Além dos cinco cenários pela interface, a verificação executa nove combinações de plano e preferência pelo controlador. Inclui um assinante já cadastrado, confirmação obrigatória da preferência em cada contratação, limites das três categorias, impedimento de avanço prematuro e releitura do TXT. Pedido e pagamentos possuem identificadores; cada tentativa também guarda data/hora.
 
 ## Localização das classes no código
 
@@ -63,4 +55,4 @@ Cada classe, record e enum possui seu próprio arquivo, com o mesmo nome. A tabe
 | Protocolo e previsão | [servico](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/servico) |
 | Dados de entrada e resposta | [dto](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4/src/minharefeicao/dto) |
 
-A leitura começa por `Main.java`, segue para `fronteira/TelaAssinatura.java` e depois `controle/ControladorAssinatura.java`. Os trechos do vídeo continuam correspondendo às mesmas classes, agora em arquivos individuais.
+A leitura começa por `Main.java`, segue para `fronteira/TelaAssinatura.java` e depois `controle/ControladorAssinatura.java`.
