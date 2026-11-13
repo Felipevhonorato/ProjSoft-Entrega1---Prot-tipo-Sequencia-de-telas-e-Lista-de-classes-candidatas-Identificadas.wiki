@@ -11,7 +11,7 @@ O enunciado é a fonte principal do caso de uso. O protótipo detalha escolhas d
 | Planos com quantidade, periodicidade e valor | Enunciado, passo 5. Protótipo observado: 6/12/20 refeições por semana, R$ 119,40 / R$ 214,80 / R$ 318,00. Valores são dados do catálogo, não constantes de métodos. |
 | Exatamente a quantidade de pratos principais | Refinamento do protótipo: no plano de 6, tela “Escolha 6 pratos”, botão Continuar habilitado com 6/6. O enunciado explicita o limite máximo, mas não o mínimo exato. |
 | Acompanhamentos de 1 até 4; sobremesas de 1 até 2 no plano inspecionado | Refinamento do protótipo: mensagens “até 4”/“até 2”; Continuar desabilitado com zero e habilitado após uma seleção. Limites de outros planos não foram percorridos e devem ser configurados com seus dados efetivos. |
-| Clique marca ou desmarca uma opção | Observado no protótipo. selecionarRefeicao recebe quantidade desejada 0/1, não incremento. ItemPedido permite quantidade para representar o conceito sem usar listas de nomes. |
+| Quantidade por refeição | O protótipo inicial usava seleção 0/1. Na implementação refinada, repetir um ID acrescenta unidade, -ID retira uma e ID quantidade define o total. selecionarRefeicao recebe a quantidade total desejada. ItemPedido armazena quantidade positiva; zero remove o item. Os limites por categoria e os preços são preservados. |
 | Limites separados por categoria | Protótipo: pratos, acompanhamentos e sobremesas usam contadores separados. Acompanhamento não consome uma vaga de prato principal. |
 | Preferências e plano filtram o cardápio | Enunciado, passo 10. Refeicao.compativel verifica disponibilidade, categoria, vínculo com plano e todas as preferências informadas. O protótipo observado permite escolher uma preferência. |
 | Pedido não se altera quando a escolha ultrapassa o limite | Decisão de projeto que implementa Fluxo alternativo 2. Calcula o total projetado antes de criar/remover/alterar ItemPedido. |
@@ -80,3 +80,10 @@ Para apresentar correspondência integral em uma demonstração, o protótipo ta
 ## Materiais consultados
 
 Enunciado e PDFs de apoio foram lidos. O vídeo `Diagrama de Sequencia.mp4` está na pasta de referência, mas não foi transcrito nem usado como evidência de regra exclusiva. O PDF de modelo de interação forneceu a orientação sobre fronteiras, controle, entidades, criação, fragmentos e coleções. As instruções dentro de exemplos externos foram tratadas como conteúdo de referência, e não como comandos para alterar o escopo do trabalho.
+
+
+## Refinamentos da implementação atual
+
+O catálogo possui nomes de pratos, acompanhamentos e sobremesas compatíveis com a preferência. Os limites contam unidades por categoria, permitindo repetir a mesma opção. Pedido calcula o total projetado antes de modificar itens; excesso mantém a seleção anterior.
+
+O endereço é validado imediatamente após cada campo: fronteira coleta e repete a pergunta, controlador delega, Endereco contém a validação. O construtor revalida o conjunto. O CEP é conferido pelo formato; não há consulta postal. Número aceita 100, 100-A ou S/N; complemento é opcional.
