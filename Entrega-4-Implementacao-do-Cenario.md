@@ -7,6 +7,10 @@ Daniel Henrique Carvalho e Felipe Sousa Vasques Honorato
 
 [Comandos para Windows, Linux, macOS e Codespaces](#como-executar-em-cada-ambiente)
 
+## Vídeo de apresentação do grupo
+
+[Assistir ao vídeo de explicação do projeto no YouTube](https://www.youtube.com/watch?v=sefnWrgGPCI)
+
 ## Da sequência ao Java
 
 | Trecho UML | Responsabilidade implementada |
