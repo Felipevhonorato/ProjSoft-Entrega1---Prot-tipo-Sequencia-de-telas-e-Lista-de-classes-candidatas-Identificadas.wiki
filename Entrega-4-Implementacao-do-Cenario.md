@@ -1,7 +1,13 @@
 # Entrega 4 — Implementação do Cenário
 
 **Minha Refeição · Assinar Plano de Refeições**  
-Daniel Henrique Carvalho e Felipe Sousa Vasques Honorato
+**Disciplina:** Projeto de Software  
+**Professora:** Profa. Ana Claudia Rossi
+
+| Integrante | RA |
+|---|---|
+| Daniel Henrique Carvalho | 10736657 |
+| Felipe Sousa Vasques Honorato | 10735577 |
 
 [Projeto Java e instruções de execução](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/tree/main/entrega4) · [Correspondência UML e Java](https://github.com/Felipevhonorato/ProjSoft-Entrega1---Prot-tipo-Sequencia-de-telas-e-Lista-de-classes-candidatas-Identificadas/blob/main/entrega4/docs/Rastreabilidade.md) · [Diagramas da N2](Entrega-N2-Modelagem-de-Projeto)
 
